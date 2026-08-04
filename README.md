@@ -37,6 +37,17 @@ Installs to:
 longer publishes an Intel Mac build. The other three are universal and run on
 both Apple Silicon and Intel.
 
+## Uninstalling on macOS
+
+Every installer also puts an uninstaller at:
+
+    /Applications/maddy/Uninstall maddy.command
+
+Double-click it. It lists whichever maddy plugins are actually installed and
+lets you remove all of them or pick individual ones, then asks for your
+password (the plug-in folders are owned by the system). Restart your DAW
+afterwards. Once the last maddy plugin is gone, the uninstaller removes itself.
+
 ## Windows
 
 64-bit Windows. Installs the VST3 to `C:\Program Files\Common Files\VST3`, with
@@ -46,3 +57,7 @@ The Windows installers are **not code-signed**, so SmartScreen shows an
 "unrecognized app" prompt on first run. Click **More info → Run anyway**. This is
 expected — it reflects the absence of a Windows code-signing certificate, not a
 problem with the download.
+
+To uninstall, use **Settings → Apps → Installed apps** (or Add/Remove Programs)
+and remove the entry, same as any other Windows application. No separate
+uninstaller needed — Windows handles it.
